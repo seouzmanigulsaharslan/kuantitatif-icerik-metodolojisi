@@ -1,0 +1,15 @@
+# GEO (Generative Engine Optimization) Teknik Denetim Listesi
+
+Kuantitatif İçerik Metodolojisi kapsamında bir içeriğin AI motorları tarafından "Referans Kaynak" seçilmesi için gereken kriterler:
+
+## 1. Bilgi Kazanımı (Information Gain)
+- [ ] Mevcut LLM eğitim verilerinde bulunmayan en az 3 yeni argüman/veri eklendi mi?
+- [ ] Sektörel vaka analizleri (Case Studies) metne entegre edildi mi?
+
+## 2. Semantik Varlık Yapılandırması (Entity Engineering)
+- [ ] Ana konu `About` ve `Mentions` şemalarıyla (JSON-LD) tanımlandı mı?
+- [ ] Wikipedia/Wikidata üzerindeki ilgili Entity (Varlık) URI'lerine atıf yapıldı mı?
+
+## 3. Teknik Veri Sunumu
+- [ ] İstatistiksel veriler AI botlarının en rahat okuduğu format olan `Table` (Tablo) yapısında mı?
+- [ ] Kaynak gösterimi için `Citation` etiketleri kullanıldı mı?
